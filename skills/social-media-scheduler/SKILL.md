@@ -2,7 +2,7 @@
 name: social-media-scheduler
 description: AI social media scheduler and analytics agent. Schedule, cross-post, reschedule and analyze posts across 20+ platforms (Instagram, TikTok, YouTube Shorts, X/Twitter, LinkedIn, Facebook, Threads, Pinterest, Bluesky, Reddit, Mastodon, Telegram, Discord and more) through the Repping MCP server. Use this skill whenever the user wants to schedule or plan social posts, build a content calendar, bulk-schedule a week of content, cross-post one video to many accounts, pick best posting times, find top-performing posts, audit engagement across channels, set posting queues, or automate social media from Claude, Codex, Cursor or any AI agent — even if they never say "Repping" or "MCP".
 license: MIT
-compatibility: Needs the Repping remote MCP server (https://www.repping.ai/api/mcp, OAuth sign-in, Creator plan). No API key.
+compatibility: Needs the Repping remote MCP server (https://www.repping.ai/api/mcp, OAuth sign-in, Creator plan). The MCP server needs no API key.
 ---
 
 # Social Media Scheduler (Repping MCP)

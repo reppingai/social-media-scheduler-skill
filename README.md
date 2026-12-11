@@ -22,7 +22,7 @@ An open-source (MIT) AI agent skill plus a hosted MCP server, powered by [Reppin
 - **Analytics built in.** Top posts, engagement rate, follower growth, best time to post, per-platform rollups.
 - **No hallucinated posts.** The skill reads live schemas and real account IDs. It never claims "scheduled" until the server confirms.
 - **Human in control.** Every change is a proposal you approve in Repping (or turn on auto-approve for your own scheduling).
-- **No API key to leak.** Secure OAuth sign-in. Tokens never enter the chat.
+- **No API key in your agent.** The MCP server uses OAuth sign-in, so tokens never enter the chat. (For server scripts, Repping also has a separate [publishing REST API](https://www.repping.ai/docs/api) that uses workspace API keys.)
 
 ## What you can ask
 
@@ -171,7 +171,7 @@ AGENTS.md / GEMINI.md      # entry points for Codex, Gemini and other agents
 
 **Is it free?** The skill is MIT and free. Scheduling runs on your Repping account; MCP access needs the Creator plan.
 
-**Do I need an API key?** No. You sign in with OAuth. Nothing secret goes into prompts or config files.
+**Do I need an API key?** Not for this skill. The MCP server uses OAuth, so nothing secret goes into prompts or config files. Repping also offers a [publishing REST API](https://www.repping.ai/docs/api) with workspace API keys, for scripts and servers that post without an AI agent.
 
 **Can the AI post without me?** Not by default. Every action is a proposal you approve. You can turn on *Auto-approve agent scheduling* in Repping Settings for your own posts (≥5 minutes ahead, daily cap 50).
 
@@ -193,7 +193,7 @@ AGENTS.md / GEMINI.md      # entry points for Codex, Gemini and other agents
 | Bulk calendar (50 posts per batch) | ✅ | ❌ | ⚠️ |
 | Analytics and best time to post | ✅ | ❌ | ⚠️ |
 | Human approval before publishing | ✅ | n/a | varies |
-| API key needed | ❌ OAuth only | n/a | often |
+| API key needed for the agent | ❌ OAuth sign-in (a REST API with keys exists for scripts) | n/a | often |
 
 ## Contributing
 

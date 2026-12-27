@@ -8,7 +8,7 @@
     {
       "name": "social-media-scheduler",
       "source": "./",
-      "description": "Schedule, cross-post and analyze social media on 20+ platforms from Claude via the Repping MCP server."
+      "description": "Schedule, cross-post and analyze social media on 20 platforms from Claude via the Repping MCP server."
     }
   ],
   "metadata": {

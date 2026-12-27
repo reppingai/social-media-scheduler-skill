@@ -2,7 +2,7 @@
 
 ![Social Media Scheduler Skill + MCP for AI agents by Repping.ai](assets/social-preview.png)
 
-**Schedule, cross-post and analyze social media posts on 20+ platforms from Claude Code, Claude.ai, Codex, Cursor, Gemini CLI, VS Code or ChatGPT.**
+**Schedule, cross-post and analyze social media posts on 20 platforms from Claude Code, Claude.ai, Codex, Cursor, Gemini CLI, VS Code or ChatGPT.**
 An open-source (MIT) AI agent skill plus a hosted MCP server, powered by [Repping.ai](https://www.repping.ai).
 
 > Tell your AI: *"Schedule this Reel to Instagram, TikTok and YouTube Shorts tomorrow at 6 pm, then show me last month's top posts."*
@@ -140,7 +140,7 @@ You ──prompt──▶ AI agent + social-media-scheduler skill
                    │  repping_upload_media
                    │  repping_prepare   (immutable proposal)
                    ▼
-              Repping review link ──you approve──▶ published on 20+ platforms
+              Repping review link ──you approve──▶ published on 20 platforms
 ```
 
 | MCP tool | Purpose |
@@ -188,7 +188,7 @@ AGENTS.md / GEMINI.md      # entry points for Codex, Gemini and other agents
 
 | | This skill (Repping) | Planning-only skills | Single-network tools |
 | --- | --- | --- | --- |
-| Actually schedules and publishes | ✅ 20+ platforms | ❌ text plans only | ⚠️ 1–5 networks |
+| Actually schedules and publishes | ✅ 20 platforms | ❌ text plans only | ⚠️ 1–5 networks |
 | Cross-post one video to many accounts | ✅ up to 20 accounts per post | ❌ | ⚠️ |
 | Bulk calendar (50 posts per batch) | ✅ | ❌ | ⚠️ |
 | Analytics and best time to post | ✅ | ❌ | ⚠️ |

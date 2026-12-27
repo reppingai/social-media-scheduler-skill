@@ -1,7 +1,7 @@
 {
   "name": "social-media-scheduler",
   "version": "1.0.0",
-  "description": "AI social media scheduler for Claude: schedule, cross-post and analyze posts on 20+ platforms (Instagram, TikTok, YouTube, X, LinkedIn, Threads...) via the Repping MCP server.",
+  "description": "AI social media scheduler for Claude: schedule, cross-post and analyze posts on 20 platforms (Instagram, TikTok, YouTube, X, LinkedIn, Threads...) via the Repping MCP server.",
   "author": {
     "name": "Repping.ai",
     "url": "https://www.repping.ai"
